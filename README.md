@@ -81,7 +81,6 @@ Cada marco mira el riesgo desde un lugar distinto, y por eso los resultados se c
 ├── 06-magerit-v3/                # análisis cuantitativo y riesgo residual
 ├── 07-comparativa.md             # qué aportó cada método
 ├── registro-de-riesgos.csv       # R1-R22 en formato tabla
-└── trazabilidad-wazuh.md         # vínculo con el home lab (ver abajo)
 ```
 
 Cada carpeta contiene el documento en PDF.
